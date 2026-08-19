@@ -14,16 +14,21 @@ PCB
 
 <img width="782" height="798" alt="image" src="https://github.com/user-attachments/assets/28b5c86f-6cde-4422-a727-c219fbca69fe" />
 
-Case (Top)
+<img width="676" height="745" alt="image" src="https://github.com/user-attachments/assets/ea8cb791-be1e-48b6-ab81-274b96a2168d" />
+
+<img width="670" height="741" alt="image" src="https://github.com/user-attachments/assets/329d2296-027c-4e06-a055-0192f2fb3372" />
+
+Case (CAD)
 
 <img width="909" height="671" alt="image" src="https://github.com/user-attachments/assets/6cac01b0-99c0-4f6f-8876-200141188081" />
 
-Case (Bottom)
+<img width="1194" height="694" alt="image" src="https://github.com/user-attachments/assets/412658d3-4728-4ba5-ae7a-cb873287a71f" />
 
+<img width="1249" height="708" alt="image" src="https://github.com/user-attachments/assets/266afd82-cfc3-4735-9cb2-8a2ca0a114fa" />
 
+<img width="800" height="614" alt="image" src="https://github.com/user-attachments/assets/51139022-9223-4e59-aa8f-bbce71680ebd" />
 
-Case (Legs)
-
+<img width="799" height="664" alt="image" src="https://github.com/user-attachments/assets/ce282938-e31c-464c-8f10-96692f9446b0" />
 
 
 # Build & Assembly
