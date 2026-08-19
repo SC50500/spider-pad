@@ -26,4 +26,29 @@ Case (Legs)
 
 
 
-# Build & Assemble
+# Build & Assembly
+ edit later
+
+## Required Tools
+
+- Soldering iron
+- Solder
+- Tweezers
+- Small screwdriver for M3 screws
+- Computer with USB port
+- 3D printer
+
+## Assembly Steps
+
+1. Solder all the THT diodes onto the PCB
+2. Solder the LEDs to the PCB. I rotated the direction of the bottom row by accident so refer to the PCB layout if the orientation is confusing at all
+3. Solder the microcontroller, OLED display, and switches to the PCB
+4. To assemble the case, place the PCB into the bottom shell
+5. Attach it to the top shell
+6. Secure with M3 screws.
+7. Since this build uses the ESP32-C3, I will use the ESPRESSIF Arduino IDE Extension to install firmware
+8. Plug in the ESP32-C3 to your computer with a USB cable
+9. Select the correct board and port in the Arduino IDE, then upload the firmware
+10. Modify the code if you'd like to change Van's animations or tune selection
+11. Test your OLED (check I2C, SDA/SCL pins, etc) and your speaker
+12. Once everything works, you will have a fully functional Van!
