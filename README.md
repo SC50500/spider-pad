@@ -32,8 +32,6 @@ Case (CAD)
 
 
 # Build & Assembly
- edit later
-
 ## Required Tools
 
 - Soldering iron
